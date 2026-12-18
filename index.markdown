@@ -17,7 +17,7 @@ related: false
 {% endcomment %}
 <h1 class="screen-reader-text">Wenzhuo Xu</h1>
 
-I build agentic and vision–language systems that reason about physical processes — how they behave, and whether a generated video or the equations printed in a document actually respect them. I am a Ph.D. candidate in Mechanical Engineering at Carnegie Mellon University (expected May 2027), and I spent summer 2026 as a Research Scientist Intern at Adobe Research. My background is in learned surrogates and neural operators for large-scale fluid simulation, which is where the physics grounding comes from: I spent four years building models that had to agree with a solver, and I now build systems that have to agree with the world.
+I build agentic and vision–language systems that reason about physical processes — how they behave, and whether a generated video or the equations printed in a document actually respect them. I am a Ph.D. candidate in Mechanical Engineering at Carnegie Mellon University (expected January 2027), and I spent summer 2026 as a Research Scientist Intern at Adobe Research. My background is in learned surrogates and neural operators for large-scale fluid simulation, which is where the physics grounding comes from: I spent four years building models that had to agree with a solver, and I now build systems that have to agree with the world.
 
 The thread through both halves is the same — a model's claim about a physical system should be checkable, and the machinery that checks it should be something a person can read.
 
@@ -54,7 +54,7 @@ The thread through both halves is the same — a model's claim about a physical 
 
 ## Education
 
-- **Ph.D., Mechanical Engineering** — Carnegie Mellon University, expected May 2027. Advised by Christopher McComb and Noelia Grande Gutiérrez.
+- **Ph.D., Mechanical Engineering** — Carnegie Mellon University, expected January 2027. Advised by Christopher McComb and Noelia Grande Gutiérrez.
 - **M.S., Mechanical Engineering** — Carnegie Mellon University, August 2024. Earned en route to the Ph.D.
 - **B.Eng., Mechanical Engineering & B.A., German** — Shanghai Jiao Tong University, June 2022. Dual-degree program.
 {: .edu}

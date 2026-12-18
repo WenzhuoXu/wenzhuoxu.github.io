@@ -28,9 +28,9 @@ share: false
 
 ### Research Scientist Intern — Adobe Research
 
-*May 2026 – present · with Tong Sun and Jiuxiang Gu*
+*May 2026 – August 2026 · with Tong Sun, Jiuxiang Gu, Joseph K J and Xuechen Zhang*
 
-- **[VeriPhy](/research/#veriphy)** — agentic physical reasoning for video evaluation. Core contributor; technical report in preparation.
+- **[VeriPhy](/research/#veriphy)** — agentic physical reasoning for world model evaluation and refinement. First author; [arXiv:2609.03153](https://arxiv.org/abs/2609.03153).
 - **[Project Still Life](/research/#still-life)** — executable physics from static documents. Core contributor.
 
 ### Graduate Research Assistant — Carnegie Mellon University
@@ -99,7 +99,7 @@ Collaborations: Eaton Research Labs, U.S. Army ERDC, Manufacturing Futures Insti
 
 ## Education
 
-- **Ph.D., Mechanical Engineering** — Carnegie Mellon University, expected May 2027. Advised by Christopher McComb and Noelia Grande Gutiérrez.
+- **Ph.D., Mechanical Engineering** — Carnegie Mellon University, expected January 2027. Advised by Christopher McComb and Noelia Grande Gutiérrez.
 - **M.S., Mechanical Engineering** — Carnegie Mellon University, August 2024. Earned en route to the Ph.D.
 - **B.Eng., Mechanical Engineering & B.A., German** — Shanghai Jiao Tong University, June 2022. Dual-degree program.
 {: .cv-list}

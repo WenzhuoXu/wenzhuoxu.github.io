@@ -84,6 +84,20 @@
       url: "https://asmedigitalcollection.asme.org/manufacturingscience/article/146/9/091001/1199320"
 
 # ------------------------------------------------------------- conference ---
+- id: thinking-with-anchors
+  type: conference
+  title: "Thinking with Anchors: Grounded and Efficient Document Reasoning"
+  authors: "S. Zhu, Y. Zhu, <strong>Wenzhuo Xu</strong>, J. Kuen, &hellip;, Jiuxiang Gu"
+  venue: "<em>International Conference on Learning Representations (ICLR)</em> (2027)"
+  url: "https://arxiv.org/abs/2608.04424"
+  takeaway: "Grounds document reasoning in explicit anchors in the source, so an answer can be traced back to the span it came from rather than asserted."
+  date: "2026-12"        # accepted to ICLR 2027 (decision 2026-12-17); arXiv:2608.04424
+  links:
+    - label: "arXiv"
+      url: "https://arxiv.org/abs/2608.04424"
+    - label: "HuggingFace"
+      url: "https://huggingface.co/collections/adopd/thinking-with-anchors"
+
 - id: duct-idetc
   type: conference
   title: "Fast super-resolution analysis of low-pressure duct air flow through adaptive domain decomposition"
@@ -121,20 +135,6 @@
       url: "https://dl.acm.org/doi/abs/10.1145/3576914.3587552"
 
 # ------------------------------------ preprints and technical reports ---
-- id: thinking-with-anchors
-  type: report
-  title: "Thinking with Anchors: Grounded and Efficient Document Reasoning"
-  authors: "S. Zhu, Y. Zhu, <strong>Wenzhuo Xu</strong>, J. Kuen, &hellip;, Jiuxiang Gu"
-  venue: "arXiv preprint arXiv:2608.04424 (2026)"
-  url: "https://arxiv.org/abs/2608.04424"
-  takeaway: "Grounds document reasoning in explicit anchors in the source, so an answer can be traced back to the span it came from rather than asserted."
-  date: "2026-08"        # arXiv:2608.04424, submitted 2026-08-05
-  links:
-    - label: "arXiv"
-      url: "https://arxiv.org/abs/2608.04424"
-    - label: "HuggingFace"
-      url: "https://huggingface.co/collections/adopd/thinking-with-anchors"
-
 - id: veriphy
   type: report
   title: "VeriPhy: Agentic Physical Reasoning for World Model Evaluation and Refinement"
