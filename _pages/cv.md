@@ -74,7 +74,10 @@ Collaborations: Eaton Research Labs, U.S. Army ERDC, Manufacturing Futures Insti
 
 ## Professional service
 
-**Peer reviewer** — IEEE/ASME Transactions on Mechatronics · Journal of Mechanical Design
+**Peer reviewer (conferences)** — International Conference on Learning Representations (ICLR 2027)
+{: .cv-note}
+
+**Peer reviewer (journals)** — npj Artificial Intelligence · IEEE/ASME Transactions on Mechatronics · Journal of Mechanical Design · Scientific Reports · Engineering with Computers · Simulation Modelling Practice and Theory · Array · Computer Modeling in Engineering & Sciences · Discover Applied Sciences
 {: .cv-note}
 
 **Memberships** — Association for Computing Machinery (ACM) · American Society of Mechanical Engineers (ASME) · American Physical Society (APS) · American Heart Association (AHA)
